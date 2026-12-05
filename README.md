@@ -74,3 +74,7 @@ Open Filters > Amalgamated Gemstone, or search for the reward name. The gemstone
 ## Weekly boss
 
 Find Weekly boss above the event list, even before activation. Use Manage weekly boss to enable reminders or change the target. Confirm suggestions against your in-game objective. Mark Done this week directly in the event list or reminder popup to stop that boss's reminders until Monday 07:30 UTC; undo is available. No achievement completion is detected automatically.
+
+## Snooze during fractals or other activities
+
+Right-click Tyria Chronicle's clock icon and choose Snooze notifications for 15, 30, 60 or 120 minutes. This pauses event, weekly and fishing alerts and sounds without changing your event choices. Cancel early from the same menu or the footer's reminder summary. The pause ends automatically, or when the addon/game restarts; normal Notifications and Mute settings still apply.

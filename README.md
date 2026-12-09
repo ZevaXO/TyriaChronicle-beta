@@ -80,3 +80,5 @@ Find Weekly boss above the event list, even before activation. Use Manage weekly
 Right-click Tyria Chronicle's clock icon and choose Snooze notifications for 15, 30, 60 or 120 minutes. This pauses event, weekly and fishing alerts and sounds without changing your event choices. Cancel early from the same menu or the footer's reminder summary. The pause ends automatically, or when the addon/game restarts; normal Notifications and Mute settings still apply.
 
 From 0.2.32-beta, the Infusion train template adds Piñata -> Chak Gerent -> Octovine -> Death-Branded Shatterer, with rare-reward explanations. Planning keeps duration and travel margins and can choose a later cycle. Drakkar is an optional ongoing-event tip, not a guaranteed fifth scheduled stop.
+
+From 0.2.34-beta, Festivals includes a Wintersday activity guide with a Crown Pavilion waypoint, activity access and daily/weekly tips. It does not invent global countdowns for instance rounds or detect festival availability and achievement progress.
